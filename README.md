@@ -1,6 +1,8 @@
 # tuple(playground)
 
-**An interactive, click-through lesson on Python tuples, built for my MSBA classmates.**
+> **The problem:** tuples look almost exactly like lists in Python but behave differently, and our MSBA bootcamp had an interactive tool for lists but none for tuples, so many of us got stuck. I built one: an interactive, click-through lesson on Python tuples for my classmates.
+
+**Tech:** React 19 · Vite · Tailwind CSS · JavaScript · GitHub Pages and GitHub Actions
 
 **[▶ Open the playground](https://melisgurbuz8.github.io/python-tuple-playground/)**: runs in the browser, nothing to install.
 
